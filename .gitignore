@@ -55,3 +55,6 @@ backend/.venv/
 
 # Personal notes kept beside the code — never commit
 knowledge_doc.md
+
+# Local agent handoff notes
+HANDOFF.md
